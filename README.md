@@ -29,3 +29,17 @@ Using **ANN** & **Fuzzy logic** to build and train a credit risk detection model
 | `previous` | Integer | Number of contacts performed before this campaign | `0`, `2`, `5` |
 | `poutcome` | Categorical | Outcome of previous marketing campaign | `success`, `failure`, `other`, `unknown` |
 | `LOAN_APPROVAL` | Binary  | Target label indicating final loan approval status | `1`, `0` |
+
+
+# SC09 — AHPV Credit Risk Detection Model
+
+Soft Computing Capstone Project (B.Tech CSE-AI, Galgotias University) by **Ayush Dubey (`24SCSE1410094`)**.
+
+## Quick Start (Windows PowerShell)
+```powershell
+git clone --branch step-7-final-documentation [https://github.com/ayushdubeyjhansi/AHPV_Credit_Risk_Detection_Model.git](https://github.com/ayushdubeyjhansi/AHPV_Credit_Risk_Detection_Model.git)
+cd AHPV_Credit_Risk_Detection_Model
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-step7-runtime.txt
+python -m streamlit run app.py
