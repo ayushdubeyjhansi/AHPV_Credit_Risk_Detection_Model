@@ -5,8 +5,8 @@
 - **Author**: Vinit sharma (Admission No: `24SCSE1410006`, Galgotias University)
 - **Faculty Guide**: Bipul Kumar Shahi
 - **Branch**: `step-7-final-documentation` (created from `step-6-testing`)
-- **Commit tested**: `[paste output of: git rev-parse --short HEAD]`
-- **Python version**: `[paste output of: python --version]` (`.venv`)
+- **Commit tested**: `89b89f7`
+- **Python version**: `Python 3.14.7` (`.venv`)
 
 ## Technical Review & Action List
 | Check or Gap | Action and Evidence | Status |
@@ -32,3 +32,4 @@
 
 ## Contributions
 - **Vinit sharma (`24SCSE1410006`)**: Authored `report/final_report.md` and `presentation/project_presentation.pptx`, updated `README.md`, executed clean-environment verification and rehearsal checks, and compiled `docs/STEP-7.md`.
+- **Ayush Dubey (`24SCSE1410094`)**: edited and updated `docs/STEP-7.md`
