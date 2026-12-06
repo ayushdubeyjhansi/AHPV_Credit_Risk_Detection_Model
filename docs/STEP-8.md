@@ -74,4 +74,4 @@ Every member of **Team: NAME NOT FOUND** can explain the complete SC09 workflow 
 - **Project Presentation (8 Slides, PPTX & PDF)**: `presentation/project_presentation.pptx` and `presentation/project_presentation.pdf`
 - **Saved Model Bundle**: `models/ann_pipeline_model.joblib`
 - **Final Check Log**: `data/reports/step8_final_checks.txt`
-- **LinkedIn Project Showcase Post**: `[paste direct LinkedIn post URL from "... -> Copy link to post"]`
+- **LinkedIn Project Showcase Post**: `https://www.linkedin.com/feed/update/urn:li:ugcPost:7535197285874556928/?openCollaboratorList=false`
